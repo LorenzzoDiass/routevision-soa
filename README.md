@@ -177,6 +177,13 @@ O sistema possui tratamento de exceções customizadas para garantir que erros o
 
 ---
 
+## 📊 Diagrama de Fluxo
+
+<img width="1920" height="1080" alt="Cliente" src="https://github.com/user-attachments/assets/e14b612a-e573-4dd8-aa09-f9fa46f8af26" />
+
+
+---
+
 ## 🖼️ Evidências de Execução
 
 ### Swagger
